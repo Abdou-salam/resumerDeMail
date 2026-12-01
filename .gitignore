@@ -1,0 +1,25 @@
+cat > .gitignore <<'EOF'
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+EOF
