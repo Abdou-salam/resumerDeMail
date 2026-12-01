@@ -5,3 +5,6 @@ sentence-transformers
 sentencepiece
 sacremoses
 numpy
+nltk
+networkx
+scikit-learn
