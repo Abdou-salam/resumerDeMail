@@ -5,7 +5,7 @@ from src.services.email_service import EmailService, EmailResult, Operation
 
 
 class FakeSummarizer:
-    def summarize(self, text):
+    def summarize(self, text: str, language: str = "fr") -> str:
         return "Résumé : " + text
 
 

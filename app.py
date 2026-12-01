@@ -2,7 +2,7 @@ import time
 
 import streamlit as st
 
-from src.models.extractive import ExtractiveSummarizer
+from src.models.textrank import TextRankSummarizer
 from src.models.translator import EmailTranslator
 from src.services.email_service import EmailService, Operation
 
@@ -20,8 +20,9 @@ st.set_page_config(page_title="MailSummarizer", page_icon="📧", layout="wide")
 # service a besoin du modèle, puis le résultat est mis en cache et partagé
 # entre les sessions. L'interface s'affiche donc immédiatement.
 @st.cache_resource(show_spinner="Chargement du modèle de résumé...")
-def get_summarizer() -> ExtractiveSummarizer:
-    return ExtractiveSummarizer(max_sentences=3)
+def get_summarizer() -> TextRankSummarizer:
+    return TextRankSummarizer(max_sentences=5)
+   
 
 
 @st.cache_resource(show_spinner="Chargement du modèle de traduction...")
